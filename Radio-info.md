@@ -1,4 +1,3 @@
-Welcome to the ZonkeyNet wiki!
 # Signal Type
 First, not all radio signals are the same. They differ in how they travel, and how they react when they encounter materials.
 
