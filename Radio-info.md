@@ -37,3 +37,19 @@ Antennas on cars are usually mounted on the roof or trunk and can extend several
 For example, a 25 watt marine radio will roughly have a maximum range of 60 nautical miles (111 km) between antennas mounted on tall ships, but that same radio will only have a range of 5 nautical miles (9 km) between antennas mounted on small boats at sea level. Both ships have the same 25 watt radio, the difference in this example is the height of the antenna. From the air it gets even better. Most airband radios are 5 - 8 watts and typically have a range of around 200 miles. See what a difference antenna height can make?  In fact, when trying to increase your range, increasing your antenna height is a more effective way to extend your range than increasing your power, you get get more bang-for your buck (so to speak).
 
 To sum it up, the higher your antenna the longer your communication range.  For mounted antennas, it's important to mount your antenna on the highest point possible. Also, mount your antenna in a straight-up position, not at an angle. For handheld radios, instead of a stubby antenna, get a whip antenna to maximize your range.
+
+One last thing we didn't mention is weather, and other atmospheric conditions, can affect radio transmissions. But since there isn't much you can do about mother nature, we will only give it a passing mention here. If you really need to know about the affects of weather on radio transmission then that's a whole other conversation.
+Key Points
+
+### The key factors affecting communication range are: antenna, obstructions, signal strength (wattage), and signal type.
+* The distance to the horizon is the maximum communication range for most two-way radios.
+* The higher your antenna, the farther your signal can reach before hitting the horizon, therefore the longer your communication range.
+* For mounted antennas, mount your antenna standing straight-up on the highest point possible.
+* For handheld radios, instead of a stubby antenna, get a whip antenna.
+* Radio waves generally won't pass through metal or hills at all.
+* Each successive object a radio signal passes through reduces it's range.
+* A stronger signal is capable of withstanding successive passes through obstacles, allowing it to travel farther.
+* Either VHF or UHF radio technology can work for you if you don’t really have a long range to cover.
+* If you are using the radio primarily outdoors with clear line-of-sight, then VHF is a better choice because it's signal will travel farther.
+* If you are using the radio in or around buildings, in urban areas, or heavily wooded areas, then UHF is a better choice because it's signal will navigate around obstacles better.
+* If you must have a longer range than most radios can provide, then consider build a repeater.
