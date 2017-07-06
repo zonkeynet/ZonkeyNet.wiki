@@ -50,4 +50,5 @@ Launch XCode and bring up the Preferences panel. Click on the Downloads tab. Cli
 **cpanp**
 * CPAN Terminal>``i Net::Server --skiptest``
 * CPAN Terminal> ``i HTTP::Server::Simple::CGI::PreFork --skiptest``
-##General Notes ZonkeyNet runs by default on port 8080, connect your browser to http://localhost:8080.
+
+ZonkeyNet runs by default on port 8080, connect your browser to http://localhost:8080.
