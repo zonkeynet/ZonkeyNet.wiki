@@ -1,3 +1,4 @@
+_Source_: [https://quality2wayradios.com/store/Radio-Range-Distance](https://quality2wayradios.com/store/Radio-Range-Distance)
 # Signal Type
 First, not all radio signals are the same. They differ in how they travel, and how they react when they encounter materials.
 
