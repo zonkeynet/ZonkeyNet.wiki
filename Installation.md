@@ -46,7 +46,8 @@ pip install irc
 
 Get XCode.
 Launch XCode and bring up the Preferences panel. Click on the Downloads tab. Click to install the Command Line Tools. Check you got 'make' installed. run:
-``perl install-modules-airchat-macosx.pl``
+``perl install-modules-airchat-macosx.pl`` than
+
 **cpanp**
 * CPAN Terminal>``i Net::Server --skiptest``
 * CPAN Terminal> ``i HTTP::Server::Simple::CGI::PreFork --skiptest``
