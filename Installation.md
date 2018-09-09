@@ -39,9 +39,6 @@ Wich will install HTTP::Server::Simple::CGI::PreFork (needed) and Net::Twitter::
 * ``apt-get install fldigi``
 (running fldigi requires a graphical environment)
 
-apt-get install python python3
-pip install irc
-
 ### MacOS X
 
 Get XCode.
